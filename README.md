@@ -2,7 +2,7 @@
 
 # Aleksey Pankratov
 
-**Rust · Godot / GDScript · TypeScript · C# · Python**
+**Godot / GDScript · TypeScript · C# · Python · Rust**
 
 I build focused, complete and offline-friendly tools and games — from a native Rust chess studio to a minimalist Godot tower defense.
 
@@ -66,7 +66,6 @@ I build focused, complete and offline-friendly tools and games — from a native
 ### 🧰 What I work with
 
 <p>
-<img src="https://img.shields.io/badge/Rust-000000?logo=rust&logoColor=white" alt="Rust">
 <img src="https://img.shields.io/badge/Godot_4-478cbf?logo=godotengine&logoColor=white" alt="Godot">
 <img src="https://img.shields.io/badge/GDScript-478cbf" alt="GDScript">
 <img src="https://img.shields.io/badge/TypeScript-3178c6?logo=typescript&logoColor=white" alt="TypeScript">
@@ -79,6 +78,7 @@ I build focused, complete and offline-friendly tools and games — from a native
 <img src="https://img.shields.io/badge/Python-3776ab?logo=python&logoColor=white" alt="Python">
 <img src="https://img.shields.io/badge/Java-007396?logo=openjdk&logoColor=white" alt="Java">
 <img src="https://img.shields.io/badge/GitHub_Actions-2088ff?logo=githubactions&logoColor=white" alt="GitHub Actions">
+<img src="https://img.shields.io/badge/Rust-000000?logo=rust&logoColor=white" alt="Rust">
 </p>
 
 What I care about in a project:

@@ -6,6 +6,9 @@
 
 I build focused, complete and offline-friendly tools and games — from a native Rust chess studio to a minimalist Godot tower defense.
 
+**Open to remote internships / junior roles:** Python backend · 1C · Fullstack (TypeScript / React).
+📫 [aleksey.pankrat00@mail.ru](mailto:aleksey.pankrat00@mail.ru) · Telegram [@Aleksey104](https://t.me/Aleksey104)
+
 </div>
 
 ---
@@ -59,6 +62,8 @@ I build focused, complete and offline-friendly tools and games — from a native
 <a href="https://github.com/Alex2pankrat/tourist_agency_prizma"><img src="https://raw.githubusercontent.com/Alex2pankrat/tourist_agency_prizma/main/docs/screenshots/catalogue.png" alt="Prizma Travel — tour catalogue" width="100%"></a>
 
 [README](https://github.com/Alex2pankrat/tourist_agency_prizma#readme)
+
+**More:** [Nearest Drivers (C#/.NET)](https://github.com/Alex2pankrat/Maxim-Technology-practice) — brute force vs spiral search vs expanding square, NUnit tests and BenchmarkDotNet benchmarks.
 
 </td>
 <td width="50%" valign="top">
